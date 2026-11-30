@@ -18,6 +18,12 @@ export const routes: Routes = [
     data: { pdfUrl: 'Dosier_Expo_2026_V2.pdf' }
   },
   {
+    path: 'expo_2026_v3',
+    component: PdfViewerComponent,
+    title: 'Tendedero de Arte - Expo 2026',
+    data: { pdfUrl: 'Dosier_Expo_2026_V3.pdf' }
+  },
+  {
     path: 'informe_cierre',
     component: PdfViewerComponent,
     title: 'Informe Cierre Dpto 701',
