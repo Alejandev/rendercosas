@@ -7,7 +7,7 @@ import { Component } from '@angular/core';
   template: `
     <section class="hero">
       <div class="hero-content">
-        <h1 class="hero-title">Render docs</h1>
+        <h1 class="hero-title notranslate" translate="no">Render docs</h1>
       </div>
     </section>
   `,
@@ -16,13 +16,28 @@ import { Component } from '@angular/core';
       display: flex;
       justify-content: center;
       align-items: center;
-      min-height: 100vh;
-      width: 100%;
+      width: 100vw;
+      height: 100vh;
+      min-height: 100dvh;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background-color: #ffffff;
-      color: #111827;
+      background: linear-gradient(-45deg, #070b1e, #0f172a, #1e1b4b, #2e1065, #172554);
+      background-size: 300% 300%;
+      animation: gradientShift 12s ease infinite;
+      color: #f8fafc;
       box-sizing: border-box;
       padding: 2rem;
+    }
+
+    @keyframes gradientShift {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
     }
 
     .hero {
@@ -40,7 +55,8 @@ import { Component } from '@angular/core';
       letter-spacing: -0.04em;
       line-height: 1.1;
       margin: 0;
-      color: #111827;
+      color: #f8fafc;
+      text-shadow: 0 4px 24px rgba(0, 0, 0, 0.35);
     }
   `]
 })
