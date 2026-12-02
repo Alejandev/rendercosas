@@ -1,5 +1,6 @@
 import { Routes } from '@angular/router';
 import { PdfViewerComponent } from './pdf-viewer.component';
+import { NotFoundComponent } from './not-found.component';
 
 export const routes: Routes = [
   { path: '', component: PdfViewerComponent, data: { pdfUrl: 'helados artesanales.pdf' } },
@@ -29,5 +30,13 @@ export const routes: Routes = [
     title: 'Informe Cierre Dpto 701',
     data: { pdfUrl: 'Informe_Cierre_Dpto_701.pdf' }
   },
-  { path: '**', redirectTo: '' }
+  {
+    path: '404',
+    component: NotFoundComponent,
+    title: '404 - Página no encontrada'
+  },
+  {
+    path: '**',
+    redirectTo: '404'
+  }
 ];
